@@ -1,0 +1,20 @@
+{
+  "job_id": "b6a1ce44-374a-4cc4-8a3b-6bf4acc80907",
+  "job_type": "document",
+  "status": "saved_locally",
+  "created_at": "2025-07-05T13:38:10.511274",
+  "updated_at": "2025-07-05T13:38:10.541431",
+  "files": [
+    {
+      "name": "test_document.pdf",
+      "path": "test_uploads\\b6a1ce44-374a-4cc4-8a3b-6bf4acc80907\\test_document.pdf",
+      "size": 31,
+      "uploaded_at": "2025-07-05T13:38:10.516275"
+    }
+  ],
+  "datev_uploads": [],
+  "errors": [],
+  "metadata": {
+    "note": "Demo mode - not uploaded to DATEV"
+  }
+}

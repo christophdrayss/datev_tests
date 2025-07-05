@@ -1,0 +1,5 @@
+.env
+/jobs
+/uploads
+/frontend/node_modules
+/example-notices

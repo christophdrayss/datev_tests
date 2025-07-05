@@ -1,0 +1,23 @@
+{
+  "job_id": "97fb9608-c535-4179-b269-ebd178dd1edc",
+  "job_type": "document",
+  "status": "failed",
+  "created_at": "2025-06-29T13:40:34.561140",
+  "updated_at": "2025-06-29T13:40:34.894789",
+  "files": [
+    {
+      "name": "error_test.pdf",
+      "path": "datev_error_uploads\\97fb9608-c535-4179-b269-ebd178dd1edc\\error_test.pdf",
+      "size": 32,
+      "uploaded_at": "2025-06-29T13:40:34.565451"
+    }
+  ],
+  "datev_uploads": [],
+  "errors": [
+    {
+      "error": "",
+      "timestamp": "2025-06-29T13:40:34.883745"
+    }
+  ],
+  "metadata": {}
+}

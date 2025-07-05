@@ -1,0 +1,36 @@
+{
+  "job_id": "cdb60076-9f02-415c-8b3e-dabf4eeaddf5",
+  "job_type": "zip",
+  "status": "extracted_locally",
+  "created_at": "2025-07-05T13:38:32.626551",
+  "updated_at": "2025-07-05T13:38:32.707349",
+  "files": [
+    {
+      "name": "test_documents.zip",
+      "path": "test_uploads\\cdb60076-9f02-415c-8b3e-dabf4eeaddf5\\test_documents.zip",
+      "size": 272,
+      "type": "zip_archive",
+      "uploaded_at": "2025-07-05T13:38:32.663574"
+    },
+    {
+      "name": "test_doc1.pdf",
+      "path": "test_uploads\\cdb60076-9f02-415c-8b3e-dabf4eeaddf5\\test_doc1.pdf",
+      "size": 23,
+      "type": "extracted",
+      "extracted_at": "2025-07-05T13:38:32.663574"
+    },
+    {
+      "name": "test_doc2.pdf",
+      "path": "test_uploads\\cdb60076-9f02-415c-8b3e-dabf4eeaddf5\\test_doc2.pdf",
+      "size": 23,
+      "type": "extracted",
+      "extracted_at": "2025-07-05T13:38:32.663574"
+    }
+  ],
+  "datev_uploads": [],
+  "errors": [],
+  "metadata": {
+    "note": "Demo mode - extracted files not uploaded to DATEV"
+  },
+  "extracted_count": 2
+}

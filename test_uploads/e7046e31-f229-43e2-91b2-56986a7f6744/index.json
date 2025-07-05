@@ -1,0 +1,20 @@
+{
+  "job_id": "e7046e31-f229-43e2-91b2-56986a7f6744",
+  "job_type": "extf",
+  "status": "saved_locally",
+  "created_at": "2025-07-05T13:38:32.520343",
+  "updated_at": "2025-07-05T13:38:32.558953",
+  "files": [
+    {
+      "name": "test_data.extf",
+      "path": "test_uploads\\e7046e31-f229-43e2-91b2-56986a7f6744\\test_data.extf",
+      "size": 36,
+      "uploaded_at": "2025-07-05T13:38:32.526339"
+    }
+  ],
+  "datev_uploads": [],
+  "errors": [],
+  "metadata": {
+    "note": "Demo mode - not uploaded to DATEV"
+  }
+}
